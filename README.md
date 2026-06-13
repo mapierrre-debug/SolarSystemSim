@@ -20,3 +20,7 @@ Navigate to the backend folder and run the server:
 ```bash
 cd Backend
 dotnet run
+
+```bash
+cd Client
+npm run dev
