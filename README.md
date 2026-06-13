@@ -15,12 +15,11 @@ Ensure you have the following installed on your machine:
 
 ## 🛠 Setup & Installation
 
-### 1. Configure the Backend
-Navigate to the backend folder and run the server:
+### 1. Configure the Backend/Frontend
+Navigate to the terminal and run the server and client:
 ```bash
 cd Backend
 dotnet run
 
-```bash
 cd Client
 npm run dev
