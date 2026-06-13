@@ -1,0 +1,32 @@
+:root {
+  --bg-dark: #0a0a1a;
+  --bg-light: #16162c;
+  --accent: #00e5ff;
+  --text-main: #f0f0f0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background-color: var(--bg-dark); color: var(--text-main); overflow: hidden; }
+
+/* Animated Starfield Background Effect */
+#canvas-container { position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1; background: radial-gradient(circle at center, #111 0%, #000 100%); animation: pulseSpace 10s infinite alternate; }
+
+@keyframes pulseSpace {
+  0% { background: radial-gradient(circle at center, #0a0a1a 0%, #000000 100%); }
+  100% { background: radial-gradient(circle at center, #16162c 0%, #020205 100%); }
+}
+
+/* Unique Overlay Layout */
+.ui-overlay { position: absolute; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 10; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; padding: 2rem; }
+
+header { display: flex; justify-content: space-between; align-items: center; pointer-events: auto; }
+header h1 { font-size: 2rem; font-weight: 300; letter-spacing: 2px; color: var(--accent); text-shadow: 0 0 10px rgba(0, 229, 255, 0.5); }
+
+.info-panel {
+  pointer-events: auto; background: rgba(22, 22, 44, 0.8); border-left: 4px solid var(--accent); padding: 1.5rem;
+  border-radius: 0 8px 8px 0; max-width: 350px; backdrop-filter: blur(10px); transition: transform 0.3s ease-in-out;
+}
+
+.info-panel h2 { margin-bottom: 0.5rem; font-size: 1.5rem; }
+.info-panel p { line-height: 1.6; font-size: 0.9rem; opacity: 0.8; }
